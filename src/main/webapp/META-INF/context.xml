@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+  <!-- JNDI DataSource cho PostgreSQL -->
+  <Resource
+      name="jdbc/postgres"
+      auth="Container"
+      type="javax.sql.DataSource"
+      factory="org.apache.tomcat.dbcp.dbcp2.BasicDataSourceFactory"
+      driverClassName="org.postgresql.Driver"
+      url="jdbc:postgresql://dpg-d3d8b2idbo4c73eqq5mg-a.oregon-postgres.render.com:5432/adminuser_db_immi?sslmode=require"
+      username="adminuser_db_immi_user"
+      password="12rXDzre5l7Pt9Bxyw8V6a5w91oQ7w0O"
+      maxTotal="20"
+      maxIdle="10"
+      maxWaitMillis="10000"
+      validationQuery="SELECT 1"
+      testOnBorrow="true" />
+</Context>

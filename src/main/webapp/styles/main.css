@@ -1,0 +1,180 @@
+/* Toàn trang */
+body { 
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    background-color: #f5f7fa;
+    color: #333;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+/* Container chính */
+.container {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 900px;
+}
+
+/* Tiêu đề */
+h1 {     
+    font-size: 1.8rem;
+    color: #006d77;
+    margin-bottom: 1.5rem;    
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Bảng user */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 1rem;
+    font-size: 1rem;
+    border-radius: 10px 10px 0 0;
+    overflow: hidden; /* bo góc header */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+th {
+    background-color: #009879;
+    color: #fff;
+    font-weight: 600;
+    padding: 1rem;
+    text-align: left;
+}
+
+td {
+    padding: 1rem;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Hàng xen kẽ màu */
+tr:nth-child(even) {
+    background-color: #f3f3f3;
+}
+
+/* Hover */
+tr:hover td {
+    background-color: #eafaf5;
+}
+
+/* Highlight dữ liệu đặc biệt */
+.highlight {
+    font-weight: 600;
+    color: #009879;
+}
+
+/* Link hành động */
+a.action-link {
+    color: #009879;
+    font-weight: 600;
+    text-decoration: none;
+    margin-right: 0.5rem;
+}
+a.action-link:hover {
+    text-decoration: underline;
+}
+
+/* Nút Refresh */
+.refresh {
+    margin-top: 1rem;
+    text-align: center;
+}
+.refresh .btn {
+    background-color: #009879;
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    text-decoration: none;
+}
+.refresh .btn:hover {
+    background-color: #007f64;
+}
+
+/* Form box */
+.form-box {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 2rem auto;
+}
+
+/* Nhóm input */
+.form-group {
+    margin-bottom: 1.2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: #333;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"] {
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input:focus {
+    border-color: #009879;
+    outline: none;
+}
+
+/* Khu vực nút */
+.form-actions {
+    display: flex;
+    justify-content: flex-start;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* Nút chính */
+.btn {
+    background-color: #009879;
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #007f64;
+}
+
+/* Nút phụ (Cancel) */
+.btn-secondary {
+    background-color: #ccc;
+    color: #333;
+}
+
+.btn-secondary:hover {
+    background-color: #aaa;
+}
+
+/* Ghi chú */
+.note {
+    margin-bottom: 1rem;
+    color: #666;
+    font-style: italic;
+    text-align: center;
+}
